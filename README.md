@@ -131,6 +131,16 @@ Windows 설정의 앱 목록에서 제거해도 계정과 이용권은 유지되
 | 해지·환불 | https://allkits.kr/legal/refund |
 | 에디터 SDK | https://allkits.kr/sdk/editor |
 
+## 화면으로 보기
+
+![올킷 압축 킷 사용 순서](images/compression-02.png)
+
+![올킷 PDF·문서 킷 기능 정리](images/document-01.png)
+
+![올킷 SFTP·SSH 킷 연결 순서](images/ftp-01.png)
+
+![올킷 개인·회사 라이선스 구분](images/license-01.png)
+
 ## 키워드
 
 올킷, AllKit, Windows 유틸리티 모음, 무료 윈도우 프로그램, 개인 비상업용 무료, 무료 압축 프로그램, 분할 압축·암호 압축, 이미지 일괄 크기 조절, PDF 편집·변환, 동영상 자르기 프로그램, 화면 녹화 프로그램, 파일 검색 프로그램, 중복 파일 찾기, SFTP·SCP 프로그램, SSH 접속 프로그램, 시작 프로그램 정리, AI 비서 PC 프로그램, 회사 PC 프로그램 라이선스, 사일런트 설치. 자세한 분류는 [keywords.md](keywords.md)에 있습니다.
