@@ -1,0 +1,46 @@
+# 올킷 사용법·활용 글 모음
+
+올킷의 기능·사용 순서·연동 방법을 주제별로 정리한 글 38편입니다. 기준은 2026-11-30 공개 화면이며, 가격·기능은 바뀔 수 있으니 이용 전 공식 화면에서 다시 확인하세요.
+
+저장소 전체 안내는 [README](../README.md), 연동·API 개발가이드는 [docs](../docs/)에 있습니다.
+
+## 글 목록
+
+- [AI 비서 PC 프로그램, 윈도우 AI 에이전트·본인서류 발급 정리](ai-assistant-pc-agent.md)
+- [올킷 다운로드 전 확인할 점, 무료 범위와 후기 정보 정리](allkits-download-free-review-check.md)
+- [회사 PC 프로그램 라이선스, 업무용 좌석 구매 전 비용 계산](company-pc-license-seats.md)
+- [파일 검색 프로그램, 내용 검색·중복 파일 찾기까지 올킷으로 정리](file-search-system-cleaner.md)
+- [무료 압축 프로그램 추천, 알집·반디집 대체로 올킷 압축킷 확인](free-compression-program-allkits.md)
+- [무료 윈도우 프로그램 추천, 올킷 13개 킷 무료·유료 구분](free-windows-program-kits.md)
+- [FTP 클라이언트 무료 기준, SFTP·SCP·SSH 접속까지 올킷으로 정리](ftp-sftp-ssh-client.md)
+- [광고 추적 차단 사용법, 올킷 광고제거킷 필터·예외·긴급 끄기](g-adblock-filter-exception-guide.md)
+- [올킷 0.2.11 업데이트, 0.2.5~0.2.10 변경과 자동 확인 설정 정리](g-allkits-0-2-11-update.md)
+- [올킷 0.2.4 업데이트, 킷 11개 정리부터 대시보드까지 총정리](g-allkits-0-2-4-update.md)
+- [올킷 0.2.99 업데이트, 0.2.81 변경과 최신 버전 확인하는 법](g-allkits-0-2-99-update.md)
+- [올킷 설치 오류, 설치 전 확인할 것과 막혔을 때 문의 순서](g-allkits-install-error-check.md)
+- [올킷 요금제 선택 기준, 무료·AI 확장·업무 계산 예시](g-allkits-plan-choice-calc.md)
+- [ALZ 파일 열기, EGG 압축 풀기와 한글 파일명 깨짐 해결 순서](g-alz-egg-extract-preview.md)
+- [문서 편집기 SDK 도입 전 확인, 올킷 에디터 SDK 연동·가격 정리](g-document-editor-sdk.md)
+- [중복 파일 찾기, 올킷 검색킷 크기·해시·바이트 비교와 용량 지도](g-duplicate-file-finder-folder-map-kit.md)
+- [HWP 문서 편집기 사용법, 올킷으로 DOCX·HWPX·PDF 내려받기](g-hwp-document-editor.md)
+- [hwp 뷰어 무료로 쓰기, 올킷 문서킷으로 한글·오피스 문서 열기](g-hwp-office-document-viewer-kit.md)
+- [이미지 형식 변환, 올킷 이미지킷 보기·변환 지원 형식 구분 정리](g-image-format-view-convert-kit.md)
+- [PC AI 비서 사용법, 올킷 AI비서킷 작업 제안과 크레딧 계산](g-pc-ai-assistant-credit.md)
+- [PC 느려짐 원인 찾기, 올킷 시스템킷 작업 관리자·파일 잠금 확인](g-pc-slowdown-task-manager-file-lock-kit.md)
+- [구간 반복 재생 프로그램, 올킷 플레이어킷 A-B 반복·자막 싱크](g-player-ab-repeat-subtitle.md)
+- [상주 프로그램 정리 도구, 올킷 클리너킷 3가지 정리 방식 비교](g-resident-program-cleaner-kit.md)
+- [화면 녹화 프로그램 설정법, 올킷 캡처녹화킷 커서·시작 전 대기](g-screen-record-cursor-wait.md)
+- [SFTP 프로그램 사용법, 올킷 파일킷 사이트 관리자·전송 대기열](g-sftp-scp-file-transfer-kit.md)
+- [영상 변환 프로그램, 올킷 영상편집킷 지원 형식과 기능 사용법](g-video-convert-subtitle-kit.md)
+- [윈도우 SSH 클라이언트, 올킷 원격접속킷 접속 정보 저장 범위](g-windows-ssh-client-remote-kit.md)
+- [이미지 일괄 크기 조절, 사진 수백 장 용량 줄이기는 올킷 이미지킷](image-batch-resize-ocr-allkits.md)
+- [PDF 편집 프로그램 무료로 찾을 때, 올킷 문서킷 확인할 점](pdf-edit-free-document-viewer-allkits.md)
+- [이미지 글자 추출 이용기, 올킷 이미지킷 OCR 요금까지 확인](review-image-text-extract-ocr.md)
+- [화면 캡처 프로그램 이용기, 올킷 캡처녹화킷 화면을 따라가 봤어요](review-screen-capture-kit.md)
+- [분할 압축 프로그램 이용기, 올킷 압축킷 암호·미리보기까지 확인](review-split-compression-kit.md)
+- [시작 프로그램 정리 이용기, 올킷 클리너킷 되돌리기까지 살펴봤어요](review-startup-program-cleaner.md)
+- [시스템 사양 확인 이용기, 올킷 시스템킷으로 보는 PC 상태](review-system-spec-check-kit.md)
+- [무료 동영상 플레이어 이용기, 올킷 플레이어킷 공개 화면 정리](review-video-player-kit.md)
+- [동영상 자르기 프로그램 추천, 자막·용량 줄이기·화면 녹화까지 올킷](video-cut-subtitle-screen-record-allkits.md)
+- [윈도우 광고 차단 프로그램, 광고·추적 차단 올킷 광고제거킷 정리](windows-ad-tracker-block.md)
+- [윈도우 유틸리티 모음, PC 필수 프로그램을 올킷 13개 킷으로](windows-utility-collection-allkits.md)

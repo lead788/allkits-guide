@@ -131,6 +131,10 @@ Windows 설정의 앱 목록에서 제거해도 계정과 이용권은 유지되
 | 해지·환불 | https://allkits.kr/legal/refund |
 | 에디터 SDK | https://allkits.kr/sdk/editor |
 
+## 활용 글 모음
+
+기능별 사용 순서와 연동 방법을 풀어 쓴 글 38편은 [posts 목록](posts/README.md)에서 볼 수 있습니다.
+
 ## 화면으로 보기
 
 ![올킷 압축 킷 사용 순서](images/compression-02.png)
